@@ -7,7 +7,8 @@
 
 - 📫 How to reach me **kaluvaharshitha5@gmail.com**
 
-<h3 align="left">Connect with me:</h3>
+<h3 align="left">Connect with me:[LinkedIn](https://www.linkedin.com/in/harshitha-kaluva-03023a331?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)
+</h3>
 <p align="left">
 </p>
 
