@@ -1,9 +1,9 @@
 <h1 align="center">Hi 👋, I'm Kaluva Harshitha</h1>
 <h3 align="center">A passionate frontend developer from India</h3>
 
-- 🔭 I’m currently working on **Weather API**
+- 🔭 I’m currently working on **Major project**
 
-- 🌱 I’m currently learning **Node.js,React.js**
+- 🌱 I’m currently learning **Node.js,postman**
 
 - 📫 How to reach me **kaluvaharshitha5@gmail.com**
 <h3 align="left">Connect with me:</h3>
