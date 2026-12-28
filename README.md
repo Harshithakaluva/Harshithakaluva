@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=180&section=header&text=Kaluva%20Harshitha&fontSize=48&fontColor=ffffff&desc=Java%20%7C%20Full%20Stack%20Developer&descAlignY=68&descSize=18" width="100%" alt="Kaluva Harshitha, Java and Full Stack Developer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6a11cb,50:d6247a,100:ff6a00&height=230&section=header&text=Kaluva%20Harshitha&fontSize=48&fontColor=ffffff&desc=Java%20%7C%20Full%20Stack%20Developer&fontAlignY=34&descAlignY=54&descSize=20" width="100%" alt="Kaluva Harshitha, Java and Full Stack Developer" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/YOUR-LINKEDIN-ID)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/k6oh3NQMSY/)
@@ -59,4 +59,4 @@
 | Infosys Springboard | Java Programming Foundations (2026) |
 | Infosys Springboard | Database Management Systems (2026) |
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=100&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6a11cb,50:d6247a,100:ff6a00&height=100&section=footer" width="100%" alt="" />
