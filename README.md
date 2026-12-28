@@ -1,17 +1,62 @@
-<h1 align="center">Hi 👋, I'm Kaluva Harshitha</h1>
-<h3 align="center">A passionate frontend developer from India</h3>
+<div align="center">
 
-- 🔭 I’m currently working on **Major project**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=180&section=header&text=Kaluva%20Harshitha&fontSize=48&fontColor=ffffff&desc=Java%20%7C%20Full%20Stack%20Developer&descAlignY=68&descSize=18" width="100%" alt="Kaluva Harshitha, Java and Full Stack Developer" />
 
-- 🌱 I’m currently learning **Node.js,postman**
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/YOUR-LINKEDIN-ID)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/k6oh3NQMSY/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kaluvaharshitha5@gmail.com)
 
-- 📫 How to reach me **kaluvaharshitha5@gmail.com**
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/harshitha-kaluva-03023a331/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/%20harshitha-kaluva-03023a331" height="30" width="40" /></a></p>
+</div>
 
+---
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left">
-  
-  <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> </p>
+## 👩‍💻 About Me
+
+> **I learn by building.** Final-year B.Tech Computer Science student who enjoys turning ideas into working web applications with Java and the JavaScript stack.
+
+- 🔭 Working on my **major project**
+- 🌱 Learning **Node.js** and **Postman**
+- 🎯 Looking for **software engineer** opportunities
+
+| 🥇 4 Semesters | 💻 42 Problems | 🚀 2-Month Internship | 🏆 Hackathon |
+|:---:|:---:|:---:|:---:|
+| Secured 1st position | Solved on LeetCode in Java | Infosys Springboard | Cash prize winner |
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=java,js,ts,html,css,react,bootstrap,nodejs,express,postgres,mysql,git,github,postman&perline=7" alt="Java, JavaScript, TypeScript, HTML, CSS, React, Bootstrap, Node.js, Express, PostgreSQL, MySQL, Git, GitHub, Postman" />
+
+</div>
+
+## 🚀 Featured Projects
+
+| Project | What it does | Tech | Link |
+|---|---|---|---|
+| **Library Management System** | OOP-based system with a REST API and web frontend | Java, HTML, CSS, JS | [Live](https://harshithakaluva.github.io/JavaLibrarymanagement/) |
+| **Weather Forecast App** | Weather forecasts using the OpenWeatherMap API | HTML, CSS, JS | [Live](https://harshithakaluva.github.io/Weather-Forecast/) |
+| **Suprathon** | Full-stack hackathon platform with file uploads | React, TypeScript, Express, PostgreSQL, Drizzle | n/a |
+
+## 💼 Experience
+
+**Junior Java Developer Intern, Infosys Springboard** (2026)
+- Worked on a Government Subsidy/Grant Disbursement Tracking System
+- Completed the SRS and implemented features for different user roles
+
+## 📊 LeetCode (Java)
+
+| Arrays | Linked List | Two Pointers | Hash Table | Binary Search | Sliding Window |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| 22 | 12 | 12 | 11 | 7 | 6 |
+
+## 🏆 Achievements & Certifications
+
+| 🏅 Achievement | 📌 Detail |
+|---|---|
+| Academics | 1st position for four semesters |
+| Hackathon | Received a cash prize |
+| Infosys Springboard | Java Programming Foundations (2026) |
+| Infosys Springboard | Database Management Systems (2026) |
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=100&section=footer" width="100%" alt="" />
