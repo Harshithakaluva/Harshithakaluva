@@ -1,62 +1,53 @@
-<div align="center">
+# Hi, I'm Harshitha 👋
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6a11cb,50:d6247a,100:ff6a00&height=230&section=header&text=Kaluva%20Harshitha&fontSize=48&fontColor=ffffff&desc=Java%20%7C%20Full%20Stack%20Developer&fontAlignY=34&descAlignY=54&descSize=20" width="100%" alt="Kaluva Harshitha, Java and Full Stack Developer" />
+Final-year B.Tech Computer Science student building web apps with Java and JavaScript.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/YOUR-LINKEDIN-ID)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harshitha-kaluva23/)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/k6oh3NQMSY/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kaluvaharshitha5@gmail.com)
 
-</div>
+## 🚀 What I'm Up To
 
----
-
-## 👩‍💻 About Me
-
-> **I learn by building.** Final-year B.Tech Computer Science student who enjoys turning ideas into working web applications with Java and the JavaScript stack.
-
-- 🔭 Working on my **major project**
-- 🌱 Learning **Node.js** and **Postman**
-- 🎯 Looking for **software engineer** opportunities
-
-| 🥇 4 Semesters | 💻 42 Problems | 🚀 2-Month Internship | 🏆 Hackathon |
-|:---:|:---:|:---:|:---:|
-| Secured 1st position | Solved on LeetCode in Java | Infosys Springboard | Cash prize winner |
+- 🔨 Building my major project (full-stack web app)
+- 📚 Learning Node.js and Postman for backend APIs
+- 💼 Seeking software engineer roles
 
 ## 🛠️ Tech Stack
 
-<div align="center">
+**Languages:** Java, JavaScript, TypeScript, HTML, CSS  
+**Frontend:** React, Bootstrap  
+**Backend:** Node.js, Express  
+**Databases:** PostgreSQL, MySQL  
+**Tools:** Git, GitHub, Postman, Drizzle ORM
 
-<img src="https://skillicons.dev/icons?i=java,js,ts,html,css,react,bootstrap,nodejs,express,postgres,mysql,git,github,postman&perline=7" alt="Java, JavaScript, TypeScript, HTML, CSS, React, Bootstrap, Node.js, Express, PostgreSQL, MySQL, Git, GitHub, Postman" />
+## 💻 Featured Projects
 
-</div>
+### Library Management System
+Library management system built around object-oriented design, with a web frontend.  
+**Tech:** Java, HTML, CSS, JavaScript  
+[Live Demo](https://harshithakaluva.github.io/JavaLibrarymanagement/) | [Source Code](https://github.com/Harshithakaluva/JavaLibrarymanagement)
 
-## 🚀 Featured Projects
+### Weather Forecast App
+Weather forecasts using the OpenWeatherMap API.  
+**Tech:** HTML, CSS, JavaScript  
+[Live Demo](https://harshithakaluva.github.io/Weather-Forecast/) | [Source Code](https://github.com/Harshithakaluva/Weather-Forecast)
 
-| Project | What it does | Tech | Link |
-|---|---|---|---|
-| **Library Management System** | OOP-based system with a REST API and web frontend | Java, HTML, CSS, JS | [Live](https://harshithakaluva.github.io/JavaLibrarymanagement/) |
-| **Weather Forecast App** | Weather forecasts using the OpenWeatherMap API | HTML, CSS, JS | [Live](https://harshithakaluva.github.io/Weather-Forecast/) |
-| **Suprathon** | Full-stack hackathon platform with file uploads | React, TypeScript, Express, PostgreSQL, Drizzle | n/a |
+### Suprathon Hackathon Platform
+Full-stack hackathon platform with file uploads through Cloudinary.  
+**Tech:** React, TypeScript, Express, PostgreSQL, Drizzle ORM
 
 ## 💼 Experience
 
-**Junior Java Developer Intern, Infosys Springboard** (2026)
+**Junior Java Developer Intern**, Infosys Springboard (Oct 2026 – Dec 2026)
+
 - Worked on a Government Subsidy/Grant Disbursement Tracking System
-- Completed the SRS and implemented features for different user roles
+- Completed the Software Requirements Specification (SRS)
+- Implemented features for different user roles
 
-## 📊 LeetCode (Java)
+## 🏆 Highlights
 
-| Arrays | Linked List | Two Pointers | Hash Table | Binary Search | Sliding Window |
-|:---:|:---:|:---:|:---:|:---:|:---:|
-| 22 | 12 | 12 | 11 | 7 | 6 |
-
-## 🏆 Achievements & Certifications
-
-| 🏅 Achievement | 📌 Detail |
-|---|---|
-| Academics | 1st position for four semesters |
-| Hackathon | Received a cash prize |
-| Infosys Springboard | Java Programming Foundations (2026) |
-| Infosys Springboard | Database Management Systems (2026) |
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6a11cb,50:d6247a,100:ff6a00&height=100&section=footer" width="100%" alt="" />
+- 🥇 Ranked 1st for four semesters
+- 💰 Won a cash prize in a hackathon
+- 💻 Solving problems in Java on [LeetCode](https://leetcode.com/u/k6oh3NQMSY/)
+- 📜 Java Programming Foundations (Infosys Springboard, 2026)
+- 📜 Database Management Systems (Infosys Springboard, 2026)
