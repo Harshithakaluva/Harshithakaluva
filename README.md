@@ -36,6 +36,7 @@
 |---|---|---|---|
 | **Library Management System** | OOP-based system with a REST API and web frontend | Java, HTML, CSS, JS | [Live](https://harshithakaluva.github.io/JavaLibrarymanagement/) |
 | **Weather Forecast App** | Weather forecasts using the OpenWeatherMap API | HTML, CSS, JS | [Live](https://harshithakaluva.github.io/Weather-Forecast/) |
+| **Wikipedia Search App** | Search for topics and browse Wikipedia results | HTML, CSS, JS | [Live](https://harshithakaluva.github.io/wikipedia/) |
 | **Suprathon** | Full-stack hackathon platform with file uploads | React, TypeScript, Express, PostgreSQL, Drizzle | n/a |
 
 ## 💼 Experience
